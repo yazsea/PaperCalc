@@ -1,6 +1,4 @@
-# PaperCalc
-PaperCalc 紙の取都合計算機 印刷屋向け
-
+# PaperCalc 紙の取都合計算機 印刷屋向け
 
 **対象バージョン：b0.15 / Windows EXE版**  
 用紙の断裁後寸法と面付け取都合を計算するWindowsデスクトップアプリです。Python / Tkinterで開発し、PyInstallerによる単独EXE化を想定しています。
